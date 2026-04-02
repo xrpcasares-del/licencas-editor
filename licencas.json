@@ -1,0 +1,9 @@
+{
+  "licencas": {
+    "TESTE-0001-AAAA-1111": {
+      "cliente": "Teste",
+      "expira": "2099-12-31",
+      "ativo": true
+    }
+  }
+}
